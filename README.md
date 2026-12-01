@@ -2,8 +2,7 @@
 
 ### 🔗 [My LinkedIn](https://www.linkedin.com/in/abdulrahman-ahmed66)  
 
-### 📂 [View Project Repository](https://github.com/your-username/your-repo)
-
+### 📂 [View Project Repository](https://github.com/AbdulrahmanAhmed66/Airline-Satisfaction-Analysis)
 ---
 
 ## 📝 Introduction
